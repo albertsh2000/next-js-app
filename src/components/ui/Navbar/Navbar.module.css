@@ -1,0 +1,57 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.logo {
+  color: #c7cdbb;
+  text-decoration: none;
+  font-size: 35px;
+}
+
+.menuList {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.menuList a {
+  color: #c7cdbb;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.hoverUnderlineAnimation {
+  display: inline-block;
+  position: relative;
+}
+
+.hoverUnderlineAnimation::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: #e0f3bc;
+  transition: transform 0.25s ease-out;
+}
+
+.hoverUnderlineAnimation:hover::after {
+  transform: scaleX(1);
+}
+
+.hoverUnderlineAnimation.center:hover::after {
+  transform-origin: bottom center;
+}
+
+.center {
+  text-align: center;
+}

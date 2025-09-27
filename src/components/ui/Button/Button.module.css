@@ -1,0 +1,14 @@
+.buttonPrimary {
+  padding: 10px 20px;
+  background-color: #25292d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+  font-weight: 600;
+}
+
+.buttonPrimary:hover {
+  background-color: #abc27b;
+  color: #25292d;
+}

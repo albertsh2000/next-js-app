@@ -1,0 +1,23 @@
+.label {
+  font-weight: bold;
+  display: block;
+  cursor: pointer;
+}
+
+.inputText {
+  padding: 8px;
+}
+
+.inputText,
+.inputFile {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+.inputText:focus,
+.inputFile:focus {
+  outline: none;
+  box-shadow: none;
+}
